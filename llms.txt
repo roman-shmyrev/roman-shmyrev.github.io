@@ -1,0 +1,26 @@
+# Roman Shmyrev
+
+> Food technologist with 15+ years in ready-meal production and food service; PhD student in food biotechnology. Operations director of a bakery-café chain in Mexico. Works in food cost control, recipe costing, production planning, waste reduction, inventory systems and nutrition for older adults. Languages: Spanish, English, Russian.
+
+Profile page: https://roman-shmyrev.github.io/
+ORCID: https://orcid.org/0009-0002-9088-717X
+LinkedIn: https://www.linkedin.com/in/roman-shmyrev-878520354/
+
+Texts prepared with the help of an AI assistant (Claude, Anthropic); all facts and figures checked by the author.
+
+## Reports (Zenodo, with DOI)
+
+- [Chronic kidney disease and the food industry: why millions of patients have no suitable products](https://doi.org/10.5281/zenodo.24951437): market and nutrition analysis of renal-diet food products.
+- [Ageing and hidden protein deficiency: who feeds older people and why saving on food costs more](https://doi.org/10.5281/zenodo.24949274): protein malnutrition in older adults and the cost of cheap catering.
+
+## Practical articles (English; Spanish and Russian versions linked on the profile page)
+
+- [How we found 1.5 million pesos of food cost that never existed](https://medium.com/@romanstroy26/how-we-found-1-5-million-pesos-of-food-cost-that-never-existed-599f94ab874b): cost audit in a bakery-café chain; false food cost from wrong opening inventory.
+- [Moving a bakery's production into the inventory system, step by step](https://medium.com/@romanstroy26/moving-a-bakerys-production-into-the-inventory-system-step-by-step-61cb91b66d73): recipes, sub-recipes, production orders and warehouse issues in a POS/ERP.
+- [Why a bakery's calorie numbers go wrong, and why it matters for Mexico's junk-food tax](https://medium.com/@romanstroy26/why-a-bakerys-calorie-numbers-go-wrong-and-why-it-matters-for-mexico-s-junk-food-tax-eafc6913a694): nutrition facts calculation errors and labelling.
+- [Ready meals in grocery retail: how to cut waste in half](https://medium.com/@romanstroy26/ready-meals-in-grocery-retail-how-to-cut-waste-in-half-43d48cd472dc): in-store ready-meal production for ~80 stores; waste halved.
+- [Feeding residents in care homes: cost and standards](https://medium.com/@romanstroy26/feeding-residents-in-care-homes-cost-and-standards-07daf42d1310): catering for 9 care homes with a central kitchen; food losses -15%.
+
+## Expertise
+
+Food cost control; recipe costing; food waste reduction; production planning; inventory management systems (Wansoft POS/ERP); clinical nutrition; nutrition for older adults; chronic kidney disease nutrition; food labelling; food biotechnology.

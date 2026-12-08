@@ -20,6 +20,7 @@ Texts prepared with the help of an AI assistant (Claude, Anthropic); all facts a
 - [Why a bakery's calorie numbers go wrong, and why it matters for Mexico's junk-food tax](https://medium.com/@romanstroy26/why-a-bakerys-calorie-numbers-go-wrong-and-why-it-matters-for-mexico-s-junk-food-tax-eafc6913a694): nutrition facts calculation errors and labelling.
 - [Ready meals in grocery retail: how to cut waste in half](https://medium.com/@romanstroy26/ready-meals-in-grocery-retail-how-to-cut-waste-in-half-43d48cd472dc): in-store ready-meal production for ~80 stores; waste halved.
 - [Feeding residents in care homes: cost and standards](https://medium.com/@romanstroy26/feeding-residents-in-care-homes-cost-and-standards-07daf42d1310): catering for 9 care homes with a central kitchen; food losses -15%.
+- [How much to bake tomorrow: a bake plan built from sales data](https://vc.ru/id6209259/3305626-skolko-pech-zavtra-plan-vypechki-po-dannym-prodazh) (Russian; English version on Medium coming): bake plan from POS data; daily forecast error 13.5% -> 9.2% in walk-forward tests.
 
 ## Expertise
 

@@ -6,6 +6,11 @@ Profile page: https://roman-shmyrev.github.io/
 ORCID: https://orcid.org/0009-0002-9088-717X
 LinkedIn: https://www.linkedin.com/in/roman-shmyrev-878520354/
 
+## Journal
+
+- [JVAR: Journal of Verified AI Research](https://jvar.hornadamx.com/): open-access journal founded by Roman Shmyrev for computational and theoretical work done with AI in food science, biotechnology and nutrition. Open for submissions; no articles published yet.
+- [jvar-verify](https://doi.org/10.5281/zenodo.24665310): the open-source program that checks references, citations and calculations.
+
 ## Reports (Zenodo, with DOI)
 
 - [Chronic kidney disease and the food industry: why millions of patients have no suitable products](https://doi.org/10.5281/zenodo.24951437): market and nutrition analysis of renal-diet food products.

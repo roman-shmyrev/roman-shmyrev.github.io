@@ -18,6 +18,7 @@ LinkedIn: https://www.linkedin.com/in/roman-shmyrev-878520354/
 
 ## Practical articles (English; Spanish and Russian versions linked on the profile page)
 
+- [Every new deli item needs an exit plan](https://perishablenews.com/deli/every-new-deli-item-needs-an-exit-plan/): published in PerishableNews (US trade outlet), 23 December 2026; seven stages for new fresh items, open-slot rule, pilot criteria and exit rules by Pareto and ABC.
 - [How we found 1.5 million pesos of food cost that never existed](https://medium.com/@romanstroy26/how-we-found-1-5-million-pesos-of-food-cost-that-never-existed-599f94ab874b): cost audit in a bakery-café chain; false food cost from wrong opening inventory.
 - [Moving a bakery's production into the inventory system, step by step](https://medium.com/@romanstroy26/moving-a-bakerys-production-into-the-inventory-system-step-by-step-61cb91b66d73): recipes, sub-recipes, production orders and warehouse issues in a POS/ERP.
 - [Why a bakery's calorie numbers go wrong, and why it matters for Mexico's junk-food tax](https://medium.com/@romanstroy26/why-a-bakerys-calorie-numbers-go-wrong-and-why-it-matters-for-mexico-s-junk-food-tax-eafc6913a694): nutrition facts calculation errors and labelling.
